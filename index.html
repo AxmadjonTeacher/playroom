@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f8f8f3">
+  <title>Playroom · Daily games</title>
+  <link rel="stylesheet" href="assets/styles/style.css">
+  <link rel="stylesheet" href="assets/styles/arcade.css">
+  <script defer src="assets/scripts/guess-words.js"></script>
+  <script defer src="assets/scripts/wordmark.js"></script>
+  <script defer src="assets/scripts/twinflip.js"></script>
+  <script defer src="assets/scripts/tiletrail.js"></script>
+  <script defer src="assets/scripts/arcade-games.js"></script>
+  <script defer src="assets/scripts/app.js"></script>
+</head>
+<body>
+<header><div class="wrap bar"><a class="brand" href="#home" aria-label="Playroom home"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Playroom</a><nav aria-label="Main navigation"><a href="#home" id="arcade">Arcade</a><a href="#saved" id="saved">Saved</a></nav><time id="date"></time></div></header>
+<main class="wrap" id="main"></main>
+<footer class="wrap"><b>Playroom</b><span>Daily games</span></footer>
+<dialog aria-labelledby="rules-title"><form method="dialog"><button class="close" aria-label="Close instructions">×</button><span class="eyebrow">WORDFOLD</span><h2 id="rules-title">How to play</h2><p>Use the clue to rearrange all the letters into one word. Tap the tiles or type your answer, then choose Check word.</p><p>You have three guesses. After each miss, one more letter unfolds at the start of the answer.</p><button class="primary">Got it</button></form></dialog>
+</body></html>
