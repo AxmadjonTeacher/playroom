@@ -4,19 +4,28 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f8f8f3">
-  <title>Playroom · Daily games</title>
+  <title>Playroom · Word and puzzle games</title>
   <link rel="stylesheet" href="assets/styles/style.css">
   <link rel="stylesheet" href="assets/styles/arcade.css">
+  <link rel="stylesheet" href="assets/styles/spelling-bee.css">
+  <link rel="stylesheet" href="assets/styles/word-puzzles.css">
   <script defer src="assets/scripts/guess-words.js"></script>
   <script defer src="assets/scripts/wordmark.js"></script>
+  <script defer src="assets/scripts/bee-words.js"></script>
+  <script defer src="assets/scripts/spelling-bee.js"></script>
+  <script defer src="assets/scripts/puzzle-data.js"></script>
+  <script defer src="assets/scripts/word-puzzles.js"></script>
+  <script defer src="assets/scripts/arcade-data.js"></script>
   <script defer src="assets/scripts/twinflip.js"></script>
   <script defer src="assets/scripts/tiletrail.js"></script>
   <script defer src="assets/scripts/arcade-games.js"></script>
   <script defer src="assets/scripts/app.js"></script>
 </head>
 <body>
-<header><div class="wrap bar"><a class="brand" href="#home" aria-label="Playroom home"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Playroom</a><nav aria-label="Main navigation"><a href="#home" id="arcade">Arcade</a><a href="#saved" id="saved">Saved</a></nav><time id="date"></time></div></header>
+<header><div class="wrap bar"><a class="brand" href="#home" aria-label="Playroom home"><span class="logo" aria-hidden="true"><i></i><i></i><i></i><i></i></span>Playroom</a><nav aria-label="Main navigation"><a href="#home" id="arcade">Arcade</a><a href="#saved" id="saved">Saved</a></nav><a class="telegram-link" href="https://t.me/axmadjonteacher" target="_blank" rel="noopener noreferrer" aria-label="Join Telegram channel" title="Join Telegram channel">
+  <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill="currentColor" d="M20.6 4.1 3.3 10.8c-.9.4-.9 1 .1 1.3l4.2 1.3 9.9-6.2c.5-.3.8-.1.4.2l-8 7.3 5.7 4.3c.7.5 1.3.2 1.5-.6l3.9-13.5c.2-.7-.1-1-.4-.8Z"/></svg>
+  <span>Join Telegram channel</span>
+</a></div></header>
 <main class="wrap" id="main"></main>
-<footer class="wrap"><b>Playroom</b><span>Daily games</span></footer>
-<dialog aria-labelledby="rules-title"><form method="dialog"><button class="close" aria-label="Close instructions">×</button><span class="eyebrow">WORDFOLD</span><h2 id="rules-title">How to play</h2><p>Use the clue to rearrange all the letters into one word. Tap the tiles or type your answer, then choose Check word.</p><p>You have three guesses. After each miss, one more letter unfolds at the start of the answer.</p><button class="primary">Got it</button></form></dialog>
+<footer class="wrap"><b>Playroom</b><span>Word and puzzle games</span></footer>
 </body></html>
