@@ -1,0 +1,41 @@
+.cardArt.quiz{background:radial-gradient(#9fb4dd 1px,transparent 1px) 0 0/13px 13px,#dbe5f7}
+.mini-quiz{display:grid;grid-template-columns:repeat(3,42px);gap:4px;transform:rotate(-5deg)}
+.mini-quiz b{padding:7px 0;border-radius:5px;background:#2f4a7d;color:#dff0a8;font-size:14px;text-align:center}
+.mini-quiz .on{background:#d0f59a;color:#17382e}
+
+.qb-game{width:min(1160px,94%);margin:auto;padding:18px 0 36px}
+.qb-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.qb-top label{display:flex;align-items:center;gap:10px;font-weight:650}
+.qb-top select,.qb-top button{min-height:44px;padding:0 14px;border:1px solid var(--wm-line);border-radius:12px;background:var(--wm-face);color:var(--wm-ink);font:inherit;font-size:15px;font-weight:650}
+.qb-status{margin:14px 0;text-align:center;font-size:24px;font-weight:750}.qb-status:empty{margin:7px 0}
+.qb-board{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:1px;overflow:hidden;border:1px solid var(--wm-line);border-radius:16px;background:var(--wm-line)}
+.qb-board h2{display:grid;place-items:center;min-height:62px;margin:0;padding:8px;background:var(--wm-action);font-size:17px;line-height:1.2;letter-spacing:0;text-align:center;overflow-wrap:anywhere}
+.qb-board button{height:clamp(58px,10.5vh,104px);padding:0;border:0;background:var(--wm-face);color:#23704d;font-size:clamp(20px,3.3vw,42px);font-weight:800;font-variant-numeric:tabular-nums}
+.wm-stage[data-theme=dark] .qb-board button{color:#a3dfae}
+.qb-board button:hover{background:var(--wm-active)}
+.wm-stage .qb-board button:focus-visible{outline-offset:-4px}
+.wm-stage .qb-board .done{background:var(--wm-bg);color:var(--wm-muted);opacity:.45;font-weight:500;text-decoration:line-through}
+.qb-teams{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.qb-team{position:relative;flex:1 1 150px;min-width:0;padding:12px;border:1px solid var(--wm-line);border-radius:14px;background:var(--wm-face);text-align:center}
+.qb-team.lead{border-color:#6fb583;box-shadow:inset 0 0 0 1px #6fb583}
+.qb-team input{width:calc(100% - 44px);padding:5px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--wm-ink);font:inherit;font-size:16px;text-align:center}
+.qb-team input:hover,.qb-team input:focus{border-color:var(--wm-line)}
+.qb-team strong{display:block;margin:4px 0;font-size:32px;font-variant-numeric:tabular-nums}
+.qb-team button{width:44px;height:40px;border:1px solid var(--wm-line);border-radius:10px;background:var(--wm-key);color:var(--wm-ink);font-size:20px;line-height:1}
+.qb-team div{display:flex;justify-content:center;gap:8px}
+.qb-team .qb-remove{position:absolute;top:4px;right:4px;width:32px;height:32px;border:0;background:transparent;color:var(--wm-muted)}
+.qb-add{flex:0 1 130px;min-height:80px;border:2px dashed var(--wm-line);border-radius:14px;background:transparent;color:var(--wm-ink);font-weight:650}
+.qb-card{width:min(860px,94vw);max-width:none;max-height:94vh;overflow:auto;margin:auto;padding:clamp(18px,3.5vw,40px);border:1px solid var(--wm-line);border-radius:22px;background:var(--wm-face);color:var(--wm-ink);text-align:center}
+.qb-card::backdrop{background:#0b1714b3}
+.qb-head{display:flex;justify-content:space-between;align-items:center;font-size:18px;color:var(--wm-muted)}.qb-head strong{font-size:26px;color:var(--wm-ink)}
+.qb-question{margin:clamp(22px,5vh,54px) 0 18px;font-size:clamp(23px,4vw,42px);font-weight:700;line-height:1.3}
+.qb-answer{min-height:1.4em;margin:0 0 16px;font-size:clamp(20px,3.2vw,34px);font-weight:750;line-height:1.35;color:#23704d}.wm-stage[data-theme=dark] .qb-answer{color:#a3dfae}
+.qb-award{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:24px 0}
+.qb-award div{display:grid;grid-template-columns:1fr 1fr;gap:6px;flex:0 1 210px;padding:10px;border:1px solid var(--wm-line);border-radius:12px}
+.qb-award span{grid-column:1/-1;font-weight:650;overflow-wrap:anywhere}
+.qb-award button{min-height:44px;padding:0 4px;border:0;border-radius:9px;font-size:16px;font-weight:700;background:#a3dfae;color:#132e22}.qb-award [data-wrong]{background:#f3b9a3;color:#4a1a0a}.qb-award .out{opacity:.45}
+.qb-foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}.qb-foot button{min-height:44px;padding:0 6px;border:0;background:transparent;color:var(--wm-ink);font-size:15px;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:700px){
+  .qb-board{border-radius:10px}.qb-board h2{min-height:54px;padding:4px 2px;font-size:11px;overflow-wrap:break-word;hyphens:auto}.qb-board button{height:58px}
+  .qb-teams{gap:8px}.qb-team{flex-basis:140px}.qb-award div{flex:1 1 100%}
+}

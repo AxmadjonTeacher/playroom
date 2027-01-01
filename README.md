@@ -1,6 +1,6 @@
 # Playroom
 
-Playroom is a browser arcade with fourteen games. Each game has a link you can bookmark or share, such as `/#twinflip`. Game progress is stored in the player's browser.
+Playroom is a browser arcade with fifteen games. Each game has a link you can bookmark or share, such as `/#twinflip`. Game progress is stored in the player's browser.
 
 ## Run locally
 
@@ -21,6 +21,7 @@ Open [Playroom locally](http://127.0.0.1:8000/). Use the same address on later v
 - `assets/scripts/spelling-bee.js` runs Spelling Bee. Its puzzles and word lists are in `assets/scripts/bee-words.js`.
 - `assets/scripts/word-puzzles.js` runs Word Groups, Topic Hunt, Mini Crossword, and Letter Square, and the frame that all puzzle sets share. Their puzzles are in `assets/scripts/puzzle-data.js`.
 - `assets/scripts/arcade-data.js` holds the puzzles for Twin Flip, Tile Trail, and the games in `arcade-games.js`.
+- `assets/scripts/quiz-board.js` runs Quiz Board, the team game. Edit its questions in `assets/scripts/quiz-data.js`.
 - `assets/styles/` contains the shared interface and game styles.
 
 ## Publish with GitHub Pages

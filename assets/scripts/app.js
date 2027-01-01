@@ -16,6 +16,7 @@ const games = [
   {id:'topichunt', title:'Topic Hunt', type:'Word search', description:'Find the hidden words that share one topic.', art:'hunt', href:'#topichunt', action:'Play game'},
   {id:'minicrossword', title:'Mini Crossword', type:'Crossword', description:'Solve six short clues in a small grid.', art:'cross', href:'#minicrossword', action:'Play game'},
   {id:'lettersquare', title:'Letter Square', type:'Word game', description:'Link words together to use all 12 letters.', art:'square', href:'#lettersquare', action:'Play game'},
+  {id:'quizboard', title:'Quiz Board', type:'Team game', description:'Play in teams. Choose a topic and win up to 500 points.', art:'quiz', href:'#quizboard', action:'Play game'},
   {id:'twinflip', title:'Twin Flip', type:'Vocabulary memory', description:'Flip the cards and match the words.', art:'purple', href:'#twinflip', action:'Play game'},
   {id:'tiletrail', title:'Tile Trail', type:'Logic game', description:'Find a path through a field of tiles.', art:'peach', href:'#tiletrail', action:'Play game'},
   ...arcadeGames
@@ -141,6 +142,7 @@ const arts = {
   hunt:'<div class="mini-hunt"><svg viewBox="0 0 4 4"><polyline points=".5,.5 1.5,1.5 2.5,1.5 3.5,2.5 2.5,3.5"/></svg>'+[...'TEARGOPSLNIIMACK'].map(l=>'<b>'+l+'</b>').join('')+'</div>',
   cross:'<div class="mini-cross">'+[...'BRAVEE.C.AAFTERC.O.LHURRY'].map(l=>l==='.'?'<i></i>':'<b>'+l+'</b>').join('')+'</div>',
   square:'<svg class="mini-square" viewBox="-12 -12 124 124"><rect width="100" height="100" fill="#fffdf4" stroke="#6b5a24" stroke-width="3"/><path d="M20 0 100 50 50 100 0 20 80 0" fill="none" stroke="#d99a3d" stroke-width="3"/>'+[[20,0],[50,0],[80,0],[100,20],[100,50],[100,80],[80,100],[50,100],[20,100],[0,80],[0,50],[0,20]].map(([x,y])=>`<circle cx="${x}" cy="${y}" r="7" fill="#6b5a24"/>`).join('')+'</svg>',
+  quiz:'<div class="mini-quiz">'+[100,100,100,200,200,200,300,300,300].map((n,i)=>'<b'+(i===4?' class="on"':'')+'>'+n+'</b>').join('')+'</div>',
   purple:'<div class="pairs"><i>✦</i><i>✦</i></div>',
   peach:'<div class="trail">'+'<i></i>'.repeat(9)+'</div>'
 };
@@ -246,6 +248,7 @@ function render() {
   if(route==='wordgroups'){openWordGroups();return;}
   if(route==='topichunt'){openTopicHunt();return;}
   if(route==='minicrossword'){openMiniCrossword();return;}
+  if(route==='quizboard'){openQuizBoard();return;}
   if(route==='lettersquare'){openLetterSquare();return;}
   document.title = (saved?'Saved games':'Arcade')+' · Playroom';
   const list = games.filter(g=>!saved||bookmarks.includes(g.id));
